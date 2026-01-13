@@ -1,0 +1,50 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Wellness Tracker Icon - Heart with Activity Lines -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30 C54,30 40,20 30,30 C20,40 30,60 54,80 C78,60 88,40 78,30 C68,20 54,30 54,30 Z" />
+    
+    <!-- Activity tracking lines -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M25,45 L35,45"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFF" />
+    
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M73,45 L83,45"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFF" />
+    
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,55 L40,55"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFF" />
+    
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M68,55 L78,55"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFF" />
+    
+    <!-- Progress dots as circles -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,50 m-2,0 a2,2 0 1,1 4,0 a2,2 0 1,1 -4,0" />
+    
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M63,50 m-2,0 a2,2 0 1,1 4,0 a2,2 0 1,1 -4,0" />
+    
+    <!-- Center wellness symbol -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M50,50 C50,50 48,48 48,50 C48,52 50,54 54,54 C58,54 60,52 60,50 C60,48 58,50 58,50 C58,50 56,48 54,48 C52,48 50,50 50,50 Z" />
+</vector>

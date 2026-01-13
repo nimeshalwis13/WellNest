@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Basic Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background">#FFF8FAFC</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="surface_variant">#FFF1F5F9</color>
+    
+    <!-- Primary Color (Modern Blue) -->
+    <color name="primary">#FF3B82F6</color>
+    <color name="primary_variant">#FF2563EB</color>
+    <color name="primary_dark">#FF1D4ED8</color>
+    <color name="on_primary">#FFFFFFFF</color>
+    
+    <!-- Secondary Color (Fresh Green) -->
+    <color name="secondary">#FF10B981</color>
+    <color name="secondary_variant">#FF059669</color>
+    <color name="on_secondary">#FFFFFFFF</color>
+    
+    <!-- Error Color -->
+    <color name="error">#FFEF4444</color>
+    <color name="on_error">#FFFFFFFF</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#FF1E293B</color>
+    <color name="text_secondary">#FF64748B</color>
+    <color name="text_tertiary">#FF94A3B8</color>
+    <color name="text_disabled">#FFCBD5E1</color>
+    <color name="text_hint">#FFCBD5E1</color>
+    
+    <!-- Status Colors -->
+    <color name="success">#FF10B981</color>
+    <color name="success_green">#FF10B981</color>
+    <color name="warning">#FFF59E0B</color>
+    <color name="info">#FF3B82F6</color>
+    <color name="error_red">#FFEF4444</color>
+    
+    <!-- Card Colors -->
+    <color name="card_background">#FFFFFFFF</color>
+    <color name="card_habit">#FFEFF6FF</color>
+    <color name="card_mood">#FFF0FDF4</color>
+    <color name="card_hydration">#FFF0F9FF</color>
+    <color name="card_settings">#FFF8FAFC</color>
+    
+    <!-- Mood Colors (Updated with Blue/Green Theme) -->
+    <color name="mood_very_happy">#FF10B981</color>
+    <color name="mood_happy">#FF34D399</color>
+    <color name="mood_neutral">#FF94A3B8</color>
+    <color name="mood_sad">#FF3B82F6</color>
+    <color name="mood_very_sad">#FF1D4ED8</color>
+    <color name="mood_angry">#FFEF4444</color>
+    <color name="mood_excited">#FFF59E0B</color>
+    <color name="mood_calm">#FF06B6D4</color>
+    <color name="mood_anxious">#FF8B5CF6</color>
+    <color name="mood_tired">#FF6B7280</color>
+    
+    <!-- Progress Colors -->
+    <color name="progress_complete">#FF10B981</color>
+    <color name="progress_incomplete">#FFE2E8F0</color>
+    <color name="divider_color">#FFE2E8F0</color>
+    
+    <!-- Navigation -->
+    <color name="nav_selected">#FF3B82F6</color>
+    <color name="nav_unselected">#FF94A3B8</color>
+    
+    <!-- Accent Colors (Blue/Green Theme) -->
+    <color name="accent_blue">#FFDBEAFE</color>
+    <color name="accent_green">#FFD1FAE5</color>
+    <color name="accent_purple">#FFE0E7FF</color>
+    <color name="accent_purple_light">#FFF0F4FF</color>
+    <color name="accent_orange">#FFFEF3C7</color>
+    <color name="primary_green">#FF10B981</color>
+    <color name="primary_green_light">#FFD1FAE5</color>
+    <color name="primary_light">#FFDBEAFE</color>
+    <color name="accent_blue_light">#FFF0F9FF</color>
+    <color name="warning_orange">#FFF59E0B</color>
+    <color name="surface_color">#FFF8FAFC</color>
+    <color name="background_light">#FFF1F5F9</color>
+    <color name="error_background">#FFFEF2F2</color>
+    
+    <!-- Switch Colors -->
+    <color name="switch_thumb_checked">#FF10B981</color>
+    <color name="switch_thumb_unchecked">#FFCBD5E1</color>
+    <color name="switch_track_checked">#FFD1FAE5</color>
+    <color name="switch_track_unchecked">#FFE2E8F0</color>
+    
+</resources>
